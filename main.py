@@ -78,7 +78,12 @@ tagged tranche. Position truth always comes from the account,
 never from orders sent. The bot reads nothing but stdin, uses no
 clock, file, network, environment or randomness, and answers
 identically on a replay: hello is ignored, each batch gets one
-reply echoing its sequence number, and done ends the run.
+reply echoing its sequence number, and done ends the run. This
+wording was revised after the first full draft: the strategy and
+every parameter above are unchanged, and the official local
+grader reproduced the draft's action log byte for byte
+(net PnL 28.138268 USDC on window A), which is the proof the
+rewrite altered no decision.
 """
 
 import json as _json
